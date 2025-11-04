@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "llm-transition-project"
+version = "0.2.0"
+description = "Pipeline for collecting MTG data, fine-tuning, and exporting a mobile-friendly LLM."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+accelerate = "^0.33.0"
+bitsandbytes = "^0.43.0"
+datasets = "^2.20.0"
+numpy = "^1.26.0"
+pdfplumber = "^0.10.0"
+peft = "^0.12.0"
+requests = "^2.32.0"
+sacrebleu = "^2.4.1"
+safetensors = "^0.4.2"
+sentencepiece = "^0.2.0"
+torch = "^2.2.0"
+transformers = "^4.42.0"
+tqdm = "^4.66.0"
+llama-cpp-python = "^0.2.90"
+
+[build-system]
+requires = ["poetry-core>=1.7.0"]
+build-backend = "poetry.core.masonry.api"
